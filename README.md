@@ -1,3 +1,10 @@
+# Pressgram iOS
+
+Форк Element X iOS 26.12.3. [Как сравнить исходники, собрать приложение и проверить расширения](docs/PRESSGRAM.md).
+Для разработки используется `im.pgram.ios.debug` на `x.pgram.im`. Ниже сохранена справка исходного проекта; его индикаторы CI относятся к Element.
+
+---
+
 [![Element iOS Matrix room #element-x-ios:matrix.org](https://img.shields.io/matrix/element-x-ios:matrix.org.svg?label=%23element-x-ios:matrix.org&logo=matrix&server_fqdn=matrix.org)](https://matrix.to/#/#element-x-ios:matrix.org)
 ![GitHub](https://img.shields.io/github/license/element-hq/element-x-ios)
 

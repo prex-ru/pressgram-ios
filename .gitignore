@@ -9,6 +9,14 @@ xcuserdata/
 *.dSYM.zip
 *.dSYM
 *.xcarchive
+*.p8
+*.p12
+*.mobileprovision
+*.provisionprofile
+*.pem
+*.key
+*.cer
+*.env
 
 ## SwiftPM
 .build

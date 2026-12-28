@@ -12,6 +12,7 @@ struct AppSettingsTests {
     @Test
     func defaultAccountProvider() {
         let appSettings = AppSettings.volatile()
+        appSettings.override(allowOtherAccountProviders: true)
         #expect(appSettings.defaultAccountProvider == appSettings.accountProviders[0])
         
         appSettings.previousServers = ["example.com"]

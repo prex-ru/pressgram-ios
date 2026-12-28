@@ -33,6 +33,8 @@ if [[ ! -x "$tools/xcodegen/bin/xcodegen" ]]; then
     unzip -oq "$tools/xcodegen.zip" -d "$tools"
 fi
 "$tools/xcodegen/bin/xcodegen" generate
+git diff --exit-code --stat HEAD -- ElementX.xcodeproj/project.xcproj \
+    ElementX/SupportingFiles/Info.plist ElementX/SupportingFiles/ElementX.entitlements
 project=( -project ElementX.xcodeproj -scheme ElementX -derivedDataPath "$PWD/build/DerivedData"
           -onlyUsePackageVersionsFromResolvedFile -jobs 3 )
 if [[ ${GITHUB_ACTIONS:-} == true ]]; then
